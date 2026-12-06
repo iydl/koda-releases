@@ -7,7 +7,7 @@
 <p align="center">A modular menu bar toolkit for your Mac.</p>
 
 <p align="center">
-  <a href="https://github.com/iydl/koda-releases/releases/latest/download/Koda.dmg"><b>⬇️ Download the newest Koda</b></a>
+  <a href="https://github.com/iydl/koda-releases/releases/latest"><b>⬇️ Download the newest Koda</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/iydl/koda-releases/releases/latest">What's new</a>
   &nbsp;·&nbsp;
@@ -26,7 +26,7 @@ System stats, sound with a volume for each app, network, disks, battery, keep aw
 clipboard history, alerts and more, all in one menu bar icon.
 
 ## Install
-1. **[Download Koda.dmg](https://github.com/iydl/koda-releases/releases/latest/download/Koda.dmg)** and open it.
+1. **[Download the newest Koda-x.y.dmg](https://github.com/iydl/koda-releases/releases/latest)** and open it.
 2. Drag **Koda** onto **Applications**.
 3. Open Koda. macOS will say it can't check it for malware. Click **Done**.
 4. Go to **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to Koda.

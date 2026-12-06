@@ -12,7 +12,7 @@
       <sparkle:shortVersionString>0.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul><li>Koda updates itself now: Settings → General → Updates</li><li>Alerts: notifications when your Mac runs hot, an app hogs the CPU, battery is low, the disk is full or the internet drops</li><li>Middle Click extra: tap or click with three fingers on the trackpad</li><li>Sound finds every app's audio, including web-based apps like Acellus</li><li>New app icon</li><li>Hide a tool's tab while it keeps working</li><li>Smoother Liquid Glass animations</li></ul>]]></description>
-      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.2/Koda.dmg" length="3223761" type="application/octet-stream" sparkle:edSignature="5ocopAGM5hiKTdoIxQ8X1gD2pcE8qb8SYyVN4roGqaUSP0TH2LiJ+jjrXneYodFYNXEqt2pQ+8WMd0qO9CaYAA=="/>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.2/Koda-0.2.dmg" length="3223761" type="application/octet-stream" sparkle:edSignature="5ocopAGM5hiKTdoIxQ8X1gD2pcE8qb8SYyVN4roGqaUSP0TH2LiJ+jjrXneYodFYNXEqt2pQ+8WMd0qO9CaYAA=="/>
     </item>
   </channel>
 </rss>
