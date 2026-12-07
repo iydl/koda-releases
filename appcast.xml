@@ -6,6 +6,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Koda 0.5</title>
+      <pubDate>Mon, 07 Dec 2026 01:10:21 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>New way to update: Koda downloads updates in the background and shows an Update button. Nothing installs until you click it</li><li>See what's in an update before installing, and what's new after (Settings → About)</li><li>Update settings moved to Settings → About</li><li>Terms of Service and Acknowledgements in Settings → About</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.5/Koda-0.5.dmg" length="3373270" type="application/octet-stream" sparkle:edSignature="/Ezlo8EKlHOFrmtEwcD6e8IED/3mcmyJrnOjpufaqb/XSGrBKVsl5NX6KLKRRIJjoHqjrE5z7oUg0kT1SrVlDQ=="/>
+    </item>
+    <item>
       <title>Koda 0.4</title>
       <pubDate>Mon, 07 Dec 2026 00:17:31 +0000</pubDate>
       <sparkle:version>4</sparkle:version>
