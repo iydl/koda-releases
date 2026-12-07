@@ -24,7 +24,7 @@ Koda needs macOS 26 or newer and a Mac with Apple silicon. Run it from **Applica
 
 <img src="guide/overview.png" width="340" align="right">
 
-The bar at the top switches between tools. The **gear** opens Settings and the **power button** quits Koda.
+The bar at the top switches between tools. The **gear** opens Settings and the **power button** quits Koda (it asks first, unless you tick "Don't ask again" or turn off **Ask before quitting** in Settings → General).
 
 **Overview** (the first tab) shows a summary card for every tool: Keep Awake, the volume, CPU and memory, network speeds, free disk space and battery. Click **Open** on a card to jump to that tool.
 
@@ -44,6 +44,7 @@ Long tabs **scroll** once the panel reaches its height limit. You can change the
 
 Stops your Mac (and screen) from going to sleep.
 
+- **Click the big moon** (or its title) to turn Keep Awake on with no time limit, and click again to turn it off.
 - Pick **15m, 30m, 1h, 2h, 4h** or **∞**, or set a **custom time**.
 - **Keep the screen on**: when off, only the Mac stays awake and the screen can still sleep.
 - **Only when plugged in**: pauses while you're on battery.
@@ -176,7 +177,7 @@ You can also pick the folder and the format (**PNG, JPG or HEIC**). **Recent** s
 - **Clicking it**: open, edit in Preview, show in Finder, or copy.
 - **Buttons**: choose from Copy, Save, Edit, Open, Show in Finder, Share (AirDrop, Messages...), Keep open, Delete and Close. Put them **in any order** with the arrows.
 - Show the buttons **always**, only **on hover** (they float over the picture), or **never**, as icons or icons with names.
-- **Drag the preview** into any app to drop the picture there.
+- **Dragging it**: either **drops the picture** into any app (Messages, Discord...), or **moves the preview** anywhere on screen. With "Moves the preview", turn on **Remember where I put it** and the next preview shows up in that spot.
 
 <br clear="right">
 
@@ -246,7 +247,7 @@ Tap or click with **three fingers** on the trackpad to middle click, for example
 
 Click the **gear** in Koda's panel.
 
-**General**: the **layout** (Compact, Regular or Spacious), the **panel height** before it scrolls, and **Open Koda when I log in**.
+**General**: the **layout** (Compact, Regular or Spacious), the **panel height** before it scrolls, **Open Koda when I log in** and **Ask before quitting**.
 
 ### Tools
 
