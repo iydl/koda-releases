@@ -40,5 +40,8 @@ and install when you quit, right away, or overnight.
 ## Needs
 A Mac with Apple silicon (M1 or newer) on macOS 26 Tahoe or later.
 
+## Guide
+New to Koda? The [Koda Guide](GUIDE.md) shows everything it can do, with pictures.
+
 ## Terms
 By downloading or using Koda you agree to the [Terms of Service](TERMS.md).
