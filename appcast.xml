@@ -6,6 +6,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Koda 0.6</title>
+      <pubDate>Mon, 07 Dec 2026 01:40:39 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Screenshots: choose Save, Copy, Both or Ask, plus format, timer and showing the pointer</li><li>Name screenshots your way: app, date, time and more, with your own date and time style</li><li>Customize the preview: corner, size, how long it stays (1, 3, 5 s or custom) and its buttons (pick, reorder, show on hover)</li><li>New preview buttons: Share, Open, Keep open and Close</li><li>Koda's panel now scrolls instead of running off the screen (height in Settings → General)</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.6/Koda-0.6.dmg" length="3528373" type="application/octet-stream" sparkle:edSignature="aLR9/tYYV8qNVyIa8hhxVlniR+CGpVXOYBp3JxoMdrRPuRiMLKpEJaeCWd7jhl5laJFj4aDRXWetPMBBg4beAw=="/>
+    </item>
+    <item>
       <title>Koda 0.5</title>
       <pubDate>Mon, 07 Dec 2026 01:10:21 +0000</pubDate>
       <sparkle:version>5</sparkle:version>
