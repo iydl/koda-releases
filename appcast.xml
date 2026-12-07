@@ -6,6 +6,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Koda 0.9</title>
+      <pubDate>Mon, 07 Dec 2026 23:50:11 +0000</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Koda now runs on macOS 15 Sequoia, with a look that matches Sequoia</li><li>New Theme setting (Settings → General): Modern uses Liquid Glass, Classic uses the Sequoia look</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.9/Koda-0.9.dmg" length="3595700" type="application/octet-stream" sparkle:edSignature="xAyFDKXzXWdGepeEpQ4UDG60RSzT2kmzfE64EdT+7VJhglFhwA/SQJ6xxuhcYbRq1vAZ9EAeMV7c5NpGU7d4Aw=="/>
+    </item>
+    <item>
       <title>Koda 0.8</title>
       <pubDate>Mon, 07 Dec 2026 22:14:42 +0000</pubDate>
       <sparkle:version>8</sparkle:version>
