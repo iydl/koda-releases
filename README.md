@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="https://github.com/iydl/koda-releases/releases/latest"><img src="https://img.shields.io/github/v/release/iydl/koda-releases?label=newest&color=3b6cf0" alt="Newest version"></a>
-  <img src="https://img.shields.io/badge/macOS-15%2B-555" alt="macOS 15 or later">
+  <img src="https://img.shields.io/badge/macOS-26%2B-555" alt="macOS 26 or later">
   <img src="https://img.shields.io/badge/Apple%20silicon-M1%20or%20newer-555" alt="Apple silicon">
 </p>
 
@@ -38,7 +38,7 @@ Koda updates itself. Choose how in **Settings → General → Updates**: automat
 and install when you quit, right away, or overnight.
 
 ## Needs
-A Mac with Apple silicon (M1 or newer) on macOS 15 Sequoia or later.
+A Mac with Apple silicon (M1 or newer) on macOS 26 Tahoe or later.
 
 ## Guide
 New to Koda? The [Koda Guide](GUIDE.md) shows everything it can do, with pictures.
