@@ -6,6 +6,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Koda 0.3</title>
+      <pubDate>Mon, 07 Dec 2026 00:03:56 +0000</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Screenshots extra: ⌥⇧3 full screen, ⌥⇧4 area, ⌥⇧5 options, ⌥⇧6 window (add ⌃ to copy), with a preview and your recent screenshots</li><li>Option to replace Apple's ⌘⇧3/4/5 with Koda's (Apple's come back when you turn it off or quit Koda)</li><li>New Settings → Shortcuts tab: change, add or remove any shortcut in Koda</li><li>Updates now install automatically overnight (change it in Settings → General → Updates)</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.3/Koda-0.3.dmg" length="3371401" type="application/octet-stream" sparkle:edSignature="t3WJ1Ou4/VXmhklXO8p4bHXfBDX9N8uGALG6nf8XLOkZ47EEz/3Gjxn5jNZhOEYcbV3TjXE71PqEjIG8/YDtDw=="/>
+    </item>
+    <item>
       <title>Koda 0.2</title>
       <pubDate>Sun, 06 Dec 2026 22:57:43 +0000</pubDate>
       <sparkle:version>2</sparkle:version>
