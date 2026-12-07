@@ -6,6 +6,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Koda 0.8</title>
+      <pubDate>Mon, 07 Dec 2026 22:14:42 +0000</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>0.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Quitting Koda now asks first (you can turn this off)</li><li>Keep Awake: click the big moon to turn it on or off</li><li>Screenshot preview: drag it to drop the picture into an app, or choose to move the preview anywhere (and have Koda remember the spot)</li><li>Fixed some Keep Awake options sitting off-centre</li><li>App icons load faster</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.8/Koda-0.8.dmg" length="3575275" type="application/octet-stream" sparkle:edSignature="4XQqvRmBY8SRApDwu25h8KlArqkuaer+uVxg/JuirB1FluErVtIITnLuL+HtH1hlAxa2iuCZRhRPzVaOMMjPBQ=="/>
+    </item>
+    <item>
       <title>Koda 0.7</title>
       <pubDate>Mon, 07 Dec 2026 01:45:28 +0000</pubDate>
       <sparkle:version>7</sparkle:version>
