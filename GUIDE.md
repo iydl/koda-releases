@@ -22,7 +22,7 @@ Koda needs macOS 26 or newer and a Mac with Apple silicon. Run it from **Applica
 
 ## The panel
 
-<img src="guide/overview.png" width="340" align="right">
+<img src="guide/0.8/overview.png" width="340" align="right">
 
 The bar at the top switches between tools. The **gear** opens Settings and the **power button** quits Koda (it asks first, unless you tick "Don't ask again" or turn off **Ask before quitting** in Settings → General).
 
@@ -40,7 +40,7 @@ Long tabs **scroll** once the panel reaches its height limit. You can change the
 
 ## Keep Awake
 
-<img src="guide/keep-awake.png" width="340" align="right">
+<img src="guide/0.8/keep-awake.png" width="340" align="right">
 
 Stops your Mac (and screen) from going to sleep.
 
@@ -56,7 +56,7 @@ Stops your Mac (and screen) from going to sleep.
 
 ## Sound
 
-<img src="guide/sound.png" width="340" align="right">
+<img src="guide/0.8/sound.png" width="340" align="right">
 
 - The main **volume** and which **speaker or headphones** you're using, with format, channels and delay.
 - **A separate volume for every app** that's playing sound: turn Discord down without touching Spotify. Koda finds the real app even when sound comes from a browser tab or a helper process.
@@ -68,7 +68,7 @@ Sliders **snap to 100%** with a small tick, so it's easy to put an app back to n
 
 ## System
 
-<img src="guide/system.png" width="340" align="right">
+<img src="guide/0.8/system.png" width="340" align="right">
 
 - **CPU, GPU and memory** use with live graphs.
 - **Temperatures, power use and fans**.
@@ -80,7 +80,7 @@ Sliders **snap to 100%** with a small tick, so it's easy to put an app back to n
 
 ## Network
 
-<img src="guide/network.png" width="340" align="right">
+<img src="guide/0.8/network.png" width="340" align="right">
 
 - **Download and upload speeds** with a graph of the last minute.
 - **Connection**: Wi-Fi or Ethernet, signal strength, latency (ping), VPN and link speed.
@@ -92,7 +92,7 @@ Sliders **snap to 100%** with a small tick, so it's easy to put an app back to n
 
 ## Disks
 
-<img src="guide/disks.png" width="340" align="right">
+<img src="guide/0.8/disks.png" width="340" align="right">
 
 - **Read and write speeds** with a graph.
 - **Storage**: what's using your disk (your files and apps, macOS, swap, "can be cleared" and free space). Opens a bigger Storage window that shows what's using space and your biggest files.
@@ -101,7 +101,7 @@ Sliders **snap to 100%** with a small tick, so it's easy to put an app back to n
 
 <br clear="right">
 
-<img src="guide/disks-clean.png" width="340" align="right">
+<img src="guide/0.8/disks-clean.png" width="340" align="right">
 
 **Clean** finds files that are safe to remove: old temporary files, old macOS caches, old logs and crash reports, and old saved window positions. Untick anything you want to keep, then click **Clean up**.
 
@@ -113,7 +113,7 @@ It never touches your documents, downloads, desktop, photos, Trash or other apps
 
 ## Battery
 
-<img src="guide/battery.png" width="340" align="right">
+<img src="guide/0.8/battery.png" width="340" align="right">
 
 - **Charge** and time left, or time until full.
 - **Health**, **charge cycles** and **temperature**.
@@ -131,7 +131,7 @@ Extras are off until you switch them on in **Settings → Tools**.
 
 ## Screenshots
 
-<img src="guide/screenshots-take.png" width="340" align="right">
+<img src="guide/0.8/screenshots-take.png" width="340" align="right">
 
 Screenshots that work like the Mac's own (same selection tool), with lots of options.
 
@@ -156,7 +156,7 @@ You can also pick the folder and the format (**PNG, JPG or HEIC**). **Recent** s
 
 <br clear="right">
 
-<img src="guide/screenshots-name.png" width="340" align="right">
+<img src="guide/0.8/screenshots-name.png" width="340" align="right">
 
 **File name**: name screenshots however you like.
 - Type a name and add pieces: **App** (the app you were using), **Date**, **Time**, **Type** (Full screen, Area or Window) and **Number** (counts up).
@@ -168,7 +168,7 @@ You can also pick the folder and the format (**PNG, JPG or HEIC**). **Recent** s
 
 <br clear="right">
 
-<img src="guide/screenshots-preview.png" width="340" align="right">
+<img src="guide/0.8/screenshots-preview.png" width="340" align="right">
 
 **Preview**: the picture that pops up after each screenshot.
 - **Corner**: any of the four corners.
@@ -183,7 +183,7 @@ You can also pick the folder and the format (**PNG, JPG or HEIC**). **Recent** s
 
 ## Window Snapping
 
-<img src="guide/snapping.png" width="340" align="right">
+<img src="guide/0.8/snapping.png" width="340" align="right">
 
 Move and resize windows instantly.
 
@@ -209,7 +209,7 @@ Needs the **Accessibility** permission.
 
 ## Window Switcher
 
-<img src="guide/switcher.png" width="340" align="right">
+<img src="guide/0.8/switcher.png" width="340" align="right">
 
 See every open window and jump to one.
 
@@ -222,7 +222,7 @@ Needs the **Accessibility** permission.
 
 ## Clipboard History
 
-<img src="guide/clipboard.png" width="340" align="right">
+<img src="guide/0.8/clipboard.png" width="340" align="right">
 
 Koda remembers what you copy: text, links, images and files.
 
@@ -251,7 +251,7 @@ Click the **gear** in Koda's panel.
 
 ### Tools
 
-<img src="guide/settings-tools.png" width="560">
+<img src="guide/0.8/settings-tools.png" width="560">
 
 Switch any tool or extra **on or off**. Tools that are off don't run at all and use no battery.
 
@@ -259,19 +259,19 @@ The **eye** hides a tool's tab while it keeps working. For example, keep the Win
 
 ### Menu Bar
 
-<img src="guide/settings-menubar.png" width="560">
+<img src="guide/0.8/settings-menubar.png" width="560">
 
 Show **live numbers next to the dog** in your menu bar: CPU, memory, GPU, CPU temperature, download and upload speed, free space, battery and battery time left. **Color by level** turns them yellow or red when something needs attention.
 
 ### Alerts
 
-<img src="guide/settings-alerts.png" width="560">
+<img src="guide/0.8/settings-alerts.png" width="560">
 
 Notifications when something needs you: the Mac **running hot**, an app **using lots of CPU**, **memory almost full**, **internet down** (and back), **disk almost full**, **battery low** and **fully charged**. **Test** sends a sample notification.
 
 ### Shortcuts
 
-<img src="guide/settings-shortcuts.png" width="560">
+<img src="guide/0.8/settings-shortcuts.png" width="560">
 
 Every keyboard shortcut in Koda in one place.
 
