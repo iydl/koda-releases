@@ -26,7 +26,7 @@ System stats, sound with a volume for each app, network, disks, battery, keep aw
 clipboard history, alerts and more, all in one menu bar icon.
 
 ## Install
-1. **[Download the newest Koda](https://github.com/iydl/koda-releases/releases/latest)** and open it: **Koda-x.y.dmg** for macOS 26 or later, **Koda-x.y-Sequoia.dmg** for macOS 15 Sequoia.
+1. **[Download the newest Koda](https://github.com/iydl/koda-releases/releases/latest)** and open it: **Koda-x.y-macOS-26+.dmg** for macOS 26 or later, **Koda-x.y-macOS-15.dmg** for macOS 15 Sequoia.
 2. Drag **Koda** onto **Applications**.
 3. Open Koda. macOS will say it can't check it for malware. Click **Done**.
 4. Go to **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to Koda.

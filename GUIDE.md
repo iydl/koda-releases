@@ -13,12 +13,12 @@ Everything Koda can do, tool by tool. Koda lives in your menu bar as a small dog
 
 ## Getting started
 
-1. Download the latest **Koda-X.Y.dmg** from the [Releases page](https://github.com/iydl/koda-releases/releases/latest).
+1. Download the latest **Koda-X.Y-macOS-26+.dmg** (or **Koda-X.Y-macOS-15.dmg** on macOS 15 Sequoia) from the [Releases page](https://github.com/iydl/koda-releases/releases/latest).
 2. Open it and drag **Koda** into **Applications**.
 3. Open Koda from Applications. The first time, macOS may say it can't check the app: open **System Settings → Privacy & Security** and click **Open Anyway**.
 4. Click the dog in your menu bar.
 
-Koda needs macOS 26 or newer and a Mac with Apple silicon. Run it from **Applications** so it can update itself.
+Koda needs macOS 15 Sequoia or newer and a Mac with Apple silicon. Run it from **Applications** so it can update itself.
 
 ## The panel
 

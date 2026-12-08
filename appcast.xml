@@ -12,7 +12,7 @@
       <sparkle:shortVersionString>0.14</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul><li>New Shelf extra (turn it on in Settings): start dragging a file, text, image or link and a shelf drops down under the Koda icon</li><li>Drop things on it, then drag them out into any app later. It closes by itself when it's empty or not in use</li></ul>]]></description>
-      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.14/Koda-0.14.dmg" length="3841791" type="application/octet-stream" sparkle:edSignature="qlrwbkB+juJLlN3od5s5TgIXka8Mu4CNZVy3jLiB0CviF8ngW4dCDYpSx2bcCnHVaFa9m7IpYZN8bdSjR2aVDw=="/>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.14/Koda-0.14-macOS-26%2B.dmg" length="3841791" type="application/octet-stream" sparkle:edSignature="qlrwbkB+juJLlN3od5s5TgIXka8Mu4CNZVy3jLiB0CviF8ngW4dCDYpSx2bcCnHVaFa9m7IpYZN8bdSjR2aVDw=="/>
     </item>
     <item>
       <title>Koda 0.14 (Sequoia)</title>
@@ -22,7 +22,7 @@
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <sparkle:maximumSystemVersion>25.99</sparkle:maximumSystemVersion>
       <description><![CDATA[<ul><li>New Shelf extra (turn it on in Settings): start dragging a file, text, image or link and a shelf drops down under the Koda icon</li><li>Drop things on it, then drag them out into any app later. It closes by itself when it's empty or not in use</li></ul>]]></description>
-      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.14/Koda-0.14-Sequoia.dmg" length="3843560" type="application/octet-stream" sparkle:edSignature="D1y3fUcIxY1oPRA/zCz+ONGDSIn++Fsz4BmllvjGNykQtfCWmjNnY4yI4mcG+zBGhy9Kxja/H3my8hnhEa1SDA=="/>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.14/Koda-0.14-macOS-15.dmg" length="3843560" type="application/octet-stream" sparkle:edSignature="D1y3fUcIxY1oPRA/zCz+ONGDSIn++Fsz4BmllvjGNykQtfCWmjNnY4yI4mcG+zBGhy9Kxja/H3my8hnhEa1SDA=="/>
     </item>
     <item>
       <title>Koda 0.13</title>
