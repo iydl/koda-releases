@@ -6,6 +6,25 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Koda 0.11</title>
+      <pubDate>Tue, 08 Dec 2026 00:38:54 +0000</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>0.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Liquid Glass looks right again on macOS 26 and later, and follows your Clear or Tinted setting</li><li>Classic theme now fully switches the panel to the Sequoia look</li><li>Separate download for macOS 15 Sequoia (Koda-0.11-Sequoia.dmg)</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.11/Koda-0.11.dmg" length="3593587" type="application/octet-stream" sparkle:edSignature="A1BZp1AissuTbISfGDycNvDxDmg/VWaUFcv5Gec5GKbCPeMhxNGv04xlBOFDBof9fhp5/h7iRWSf5Rk7HjscCA=="/>
+    </item>
+    <item>
+      <title>Koda 0.11 (Sequoia)</title>
+      <pubDate>Tue, 08 Dec 2026 00:38:54 +0000</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>0.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:maximumSystemVersion>25.99</sparkle:maximumSystemVersion>
+      <description><![CDATA[<ul><li>Liquid Glass looks right again on macOS 26 and later, and follows your Clear or Tinted setting</li><li>Classic theme now fully switches the panel to the Sequoia look</li><li>Separate download for macOS 15 Sequoia (Koda-0.11-Sequoia.dmg)</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.11/Koda-0.11-Sequoia.dmg" length="3605458" type="application/octet-stream" sparkle:edSignature="G73Fl+lkCXVq1ghHneRmN2KK1l003Lxt1nmvQZp5cQ0Zd2lInHYGHUHZJbBx8opK7+jG0NBWgR6q344DttjcBw=="/>
+    </item>
+    <item>
       <title>Koda 0.10</title>
       <pubDate>Tue, 08 Dec 2026 00:02:30 +0000</pubDate>
       <sparkle:version>11</sparkle:version>
