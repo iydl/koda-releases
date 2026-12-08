@@ -6,6 +6,25 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Koda 0.12</title>
+      <pubDate>Tue, 08 Dec 2026 00:59:49 +0000</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>0.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>New Devices tab in Battery: see the battery of your AirPods (left, right and case), headphones, keyboard, mouse and trackpad</li><li>Your devices also show at the bottom of Battery → All</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.12/Koda-0.12.dmg" length="3693168" type="application/octet-stream" sparkle:edSignature="Or09j/J6u1AEti1qJiyPtav+75NHXCDM9a5HeBKD9nJptgo76Mdp0fgOiZ6nGnuN1OQ0fwvcJmHqpb/LNZdeCg=="/>
+    </item>
+    <item>
+      <title>Koda 0.12 (Sequoia)</title>
+      <pubDate>Tue, 08 Dec 2026 00:59:49 +0000</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>0.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:maximumSystemVersion>25.99</sparkle:maximumSystemVersion>
+      <description><![CDATA[<ul><li>New Devices tab in Battery: see the battery of your AirPods (left, right and case), headphones, keyboard, mouse and trackpad</li><li>Your devices also show at the bottom of Battery → All</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.12/Koda-0.12-Sequoia.dmg" length="3694555" type="application/octet-stream" sparkle:edSignature="SjEHOM2M24FMwh8tLLaWZ1d+tuC+NzdN9ZhUaUGxdww/uS19L7x0OvIwZ1IVi+lYfiLPVLhsx+EGRtXD2VF6CQ=="/>
+    </item>
+    <item>
       <title>Koda 0.11</title>
       <pubDate>Tue, 08 Dec 2026 00:38:54 +0000</pubDate>
       <sparkle:version>12</sparkle:version>
