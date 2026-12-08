@@ -6,6 +6,25 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Koda 0.15</title>
+      <pubDate>Tue, 08 Dec 2026 05:48:59 +0000</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>0.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Shelf now shows up reliably when you start dragging a file</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.15/Koda-0.15-macOS-26%2B.dmg" length="3841689" type="application/octet-stream" sparkle:edSignature="yuOMagGkLCswk6S9tdb12pcEBTVe4aUeVG4XTF+e5cMtwWWOznQKP0VX6SmAaC22VPcBrUgnuAaoDqmPNOlTCw=="/>
+    </item>
+    <item>
+      <title>Koda 0.15 (Sequoia)</title>
+      <pubDate>Tue, 08 Dec 2026 05:48:59 +0000</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>0.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:maximumSystemVersion>25.99</sparkle:maximumSystemVersion>
+      <description><![CDATA[<ul><li>Shelf now shows up reliably when you start dragging a file</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.15/Koda-0.15-macOS-15.dmg" length="3843623" type="application/octet-stream" sparkle:edSignature="lLI3/w5EKqmjUdsMhu3o7Exifgiri4YTHBX9dUA3L0gk9R1zy/hkItJ6U5XxxR4YHNEAKAgralHwNfk9Zi5aCA=="/>
+    </item>
+    <item>
       <title>Koda 0.14</title>
       <pubDate>Tue, 08 Dec 2026 05:30:03 +0000</pubDate>
       <sparkle:version>15</sparkle:version>
