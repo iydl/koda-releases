@@ -6,6 +6,25 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Koda 0.13</title>
+      <pubDate>Tue, 08 Dec 2026 05:03:17 +0000</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>0.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>New Timers extra (turn it on in Settings): Pomodoro focus sessions with breaks, plus as many countdown timers as you like</li><li>Pick timer sounds, add your own, or give one timer its own sound</li><li>Disks → Clean can now empty your Trash too (off unless you turn it on)</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.13/Koda-0.13.dmg" length="3771392" type="application/octet-stream" sparkle:edSignature="8n9k/ZvM7x8ZQwH47b90MQ/cIHdLJDyBbPSGlYx1hiXyIVyCtqGOWDEaOD9sfsVYAKYDotyd1fr/iaaBKcd9Dw=="/>
+    </item>
+    <item>
+      <title>Koda 0.13 (Sequoia)</title>
+      <pubDate>Tue, 08 Dec 2026 05:03:17 +0000</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>0.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:maximumSystemVersion>25.99</sparkle:maximumSystemVersion>
+      <description><![CDATA[<ul><li>New Timers extra (turn it on in Settings): Pomodoro focus sessions with breaks, plus as many countdown timers as you like</li><li>Pick timer sounds, add your own, or give one timer its own sound</li><li>Disks → Clean can now empty your Trash too (off unless you turn it on)</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.13/Koda-0.13-Sequoia.dmg" length="3769697" type="application/octet-stream" sparkle:edSignature="aN+ujXw89rviZy1Fjd60Dpj7Xf07IbSNBLSePFeLBChr8jLof2OUtuKQVPBp2cNrHsilcEztzz4HKdDzx1y+CA=="/>
+    </item>
+    <item>
       <title>Koda 0.12</title>
       <pubDate>Tue, 08 Dec 2026 00:59:49 +0000</pubDate>
       <sparkle:version>13</sparkle:version>
