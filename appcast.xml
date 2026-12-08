@@ -6,6 +6,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Koda 0.10</title>
+      <pubDate>Tue, 08 Dec 2026 00:02:30 +0000</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>0.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Koda now runs on macOS 15 Sequoia, with a look that matches Sequoia</li><li>New Theme setting (Settings → General): Modern uses Liquid Glass, Classic uses the Sequoia look</li><li>Fixed the panel shrinking towards the middle when switching tabs (it was in 0.9)</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.10/Koda-0.10.dmg" length="3596453" type="application/octet-stream" sparkle:edSignature="QhaqsQ3D0uJDaF3+t36w8prLwiCvze70pE/9LU01HZ+IvEXP+hSFAyUZyrwUysiKrU08RJMbzFON5+kvVD38Bg=="/>
+    </item>
+    <item>
       <title>Koda 0.8</title>
       <pubDate>Mon, 07 Dec 2026 23:53:25 GMT</pubDate>
       <sparkle:version>10</sparkle:version>
