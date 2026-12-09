@@ -6,6 +6,25 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Koda 0.18</title>
+      <pubDate>Wed, 09 Dec 2026 05:31:41 +0000</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>0.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Tidier tab bar when you have lots of tabs: tabs share the space evenly and the buttons never get cut off</li><li>The extras arrow stays an arrow and lights up when you're on one of its tabs</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.18/Koda-0.18-macOS-26%2B.dmg" length="3854828" type="application/octet-stream" sparkle:edSignature="7/mPGhW92jP57A9mLBdacnQLFLlvFMOAkHn9ErARqwBgXixr5OtTHCZKFxjZrl4ikInKokkNzt1diIyOUfsiCg=="/>
+    </item>
+    <item>
+      <title>Koda 0.18 (Sequoia)</title>
+      <pubDate>Wed, 09 Dec 2026 05:31:41 +0000</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>0.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:maximumSystemVersion>25.99</sparkle:maximumSystemVersion>
+      <description><![CDATA[<ul><li>Tidier tab bar when you have lots of tabs: tabs share the space evenly and the buttons never get cut off</li><li>The extras arrow stays an arrow and lights up when you're on one of its tabs</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.18/Koda-0.18-macOS-15.dmg" length="3857561" type="application/octet-stream" sparkle:edSignature="GhGpibP9vZ+jgi4ak/LTb+Lm7AuiYWkmh2nOV42eoQcT1mITPpV7qYlPlbYp973BEr6axv6UqUFQkMJ/tY4iBg=="/>
+    </item>
+    <item>
       <title>Koda 0.17</title>
       <pubDate>Wed, 09 Dec 2026 05:13:48 +0000</pubDate>
       <sparkle:version>18</sparkle:version>
