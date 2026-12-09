@@ -6,6 +6,25 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Koda 0.19</title>
+      <pubDate>Wed, 09 Dec 2026 20:39:08 +0000</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>0.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Spotify and Apple Music in Sound → Apps now change the app's own volume, and follow it when you change it in the app</li><li>New extra: Media, with each music app's own volume (more media controls coming)</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.19/Koda-0.19-macOS-26%2B.dmg" length="3896948" type="application/octet-stream" sparkle:edSignature="G3xgqC3wGTKGutdIm4OqiSROaXl4BScq3yZRFzGxN8pvDQEvpEHOplUm+HITN5h2+rN5rKaJyzKAzq/R01thAw=="/>
+    </item>
+    <item>
+      <title>Koda 0.19 (Sequoia)</title>
+      <pubDate>Wed, 09 Dec 2026 20:39:08 +0000</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>0.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:maximumSystemVersion>25.99</sparkle:maximumSystemVersion>
+      <description><![CDATA[<ul><li>Spotify and Apple Music in Sound → Apps now change the app's own volume, and follow it when you change it in the app</li><li>New extra: Media, with each music app's own volume (more media controls coming)</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.19/Koda-0.19-macOS-15.dmg" length="3898414" type="application/octet-stream" sparkle:edSignature="pPlVJvr/mkfuvhGy9yC6MnJ/ILji0DhHW/1fQofXOoRkzlXqC+ZginBqWl6Q1UQ8yzw6K48OJBOJo5ZQRUXlDA=="/>
+    </item>
+    <item>
       <title>Koda 0.18</title>
       <pubDate>Wed, 09 Dec 2026 05:31:41 +0000</pubDate>
       <sparkle:version>19</sparkle:version>
