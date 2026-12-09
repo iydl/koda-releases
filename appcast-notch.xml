@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Koda Test (Notch)</title>
+    <description>Notch preview updates</description>
+    <language>en</language>
+    <!-- items -->
+    <item>
+      <title>Koda Test (Notch) 1</title>
+      <pubDate>Wed, 09 Dec 2026 07:47:06 +0000</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>Notch 1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Island style: a floating pill like the OLED MacBook Pro's Dynamic Island</li><li>Music and timers in the pill, extra ones as bubbles beside it</li><li>Click to open, click anywhere else to close</li><li>Macs without a notch get one</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/notch-1/Koda-Test-Notch-1-macOS-26%2B.dmg" length="4363324" type="application/octet-stream" sparkle:edSignature="1x8M5slqwzTIJxz4qRwJqUYfVujqlg9sG8tvyYDYJFNw2Ra7kycoNwixPaeDvkgNg0KW5yY+yb3de66D+APtAQ=="/>
+    </item>
+    <item>
+      <title>Koda Test (Notch) 1 (Sequoia)</title>
+      <pubDate>Wed, 09 Dec 2026 07:47:06 +0000</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>Notch 1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:maximumSystemVersion>25.99</sparkle:maximumSystemVersion>
+      <description><![CDATA[<ul><li>Island style: a floating pill like the OLED MacBook Pro's Dynamic Island</li><li>Music and timers in the pill, extra ones as bubbles beside it</li><li>Click to open, click anywhere else to close</li><li>Macs without a notch get one</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/notch-1/Koda-Test-Notch-1-macOS-15.dmg" length="4365157" type="application/octet-stream" sparkle:edSignature="OwyY1Y2uZ4oOXjFt6/lQC6rrpjmDWxTTYzXIpIQ1idP0uosa+EaNNCO3LIUo2HmJLnnHIi7ozjuwPUCj/lf5Bg=="/>
+    </item>
+  </channel>
+</rss>
