@@ -6,6 +6,25 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Koda 0.17</title>
+      <pubDate>Wed, 09 Dec 2026 05:13:48 +0000</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>0.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Shelf: drop files, text or images right on the Koda icon in the menu bar</li><li>Don't want the shelf popping up while you drag? Turn that off and just use the icon</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.17/Koda-0.17-macOS-26%2B.dmg" length="3876339" type="application/octet-stream" sparkle:edSignature="QGQ+vOfCLrwJERQhg4DXBz9H4WNEzK97TPHZf4zpGVoWPK/BEEeKcHAOROwQXUAIIyfMBKqFNiZ9NfnOP2UmBA=="/>
+    </item>
+    <item>
+      <title>Koda 0.17 (Sequoia)</title>
+      <pubDate>Wed, 09 Dec 2026 05:13:48 +0000</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>0.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:maximumSystemVersion>25.99</sparkle:maximumSystemVersion>
+      <description><![CDATA[<ul><li>Shelf: drop files, text or images right on the Koda icon in the menu bar</li><li>Don't want the shelf popping up while you drag? Turn that off and just use the icon</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.17/Koda-0.17-macOS-15.dmg" length="3881993" type="application/octet-stream" sparkle:edSignature="X8ZCDoPcvGGVW42kgGYi8FdAAGBwyXn51sM0UTdqaRMfM+f7LONhnNIu3rit9EaaauXZZ6oVYy9aDc/VRo1MBg=="/>
+    </item>
+    <item>
       <title>Koda 0.16</title>
       <pubDate>Tue, 08 Dec 2026 05:54:29 +0000</pubDate>
       <sparkle:version>17</sparkle:version>
