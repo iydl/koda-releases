@@ -6,6 +6,25 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Koda 0.20</title>
+      <pubDate>Thu, 10 Dec 2026 03:40:52 +0000</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>0.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Media tab redesigned to look like the iPhone's Lock Screen player, with a volume button for each music app's own volume</li><li>Media controls anything that's playing (YouTube, Podcasts and more), not just Spotify and Music</li><li>Shuffle and repeat (queue or one song) for Spotify and Music</li><li>Up Next for your own Music playlists</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.20/Koda-0.20-macOS-26%2B.dmg" length="4021329" type="application/octet-stream" sparkle:edSignature="83mvcFJlbd/DvbrjwHbdxBwA4A4ST+KMqESwlVcL0ol0KfPZDzc96LP5V6bPodv4FmUcEq98+jb0cranrZz6CA=="/>
+    </item>
+    <item>
+      <title>Koda 0.20 (Sequoia)</title>
+      <pubDate>Thu, 10 Dec 2026 03:40:52 +0000</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>0.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:maximumSystemVersion>25.99</sparkle:maximumSystemVersion>
+      <description><![CDATA[<ul><li>Media tab redesigned to look like the iPhone's Lock Screen player, with a volume button for each music app's own volume</li><li>Media controls anything that's playing (YouTube, Podcasts and more), not just Spotify and Music</li><li>Shuffle and repeat (queue or one song) for Spotify and Music</li><li>Up Next for your own Music playlists</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.20/Koda-0.20-macOS-15.dmg" length="4017953" type="application/octet-stream" sparkle:edSignature="1BpTKIDRe1r+Wf18tQpjcdJ8vybqzRJm9bL5OHoMTZ7qh75ZOS2SLb+KXtf7gQ3/YWVmQKVrQILxtrweDN/bDQ=="/>
+    </item>
+    <item>
       <title>Koda 0.19</title>
       <pubDate>Wed, 09 Dec 2026 20:39:08 +0000</pubDate>
       <sparkle:version>20</sparkle:version>
