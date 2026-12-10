@@ -6,6 +6,25 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Koda 0.21</title>
+      <pubDate>Thu, 10 Dec 2026 05:08:51 +0000</pubDate>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>0.21</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Media: click the song, artist or cover to open it in Spotify or Apple Music</li><li>Media: fixed Apple Music opening the wrong artist</li><li>Media: the volume button only shows the app you're looking at</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.21/Koda-0.21-macOS-26%2B.dmg" length="4022300" type="application/octet-stream" sparkle:edSignature="eRt0cRIaq6mY1n8WsZ+pz3FQtUomVNlKFEq+bjNBjy6LaDUy8uo6Y4YKUGko3w4ZCOO6GCoB1yxV8JvNvX1BBw=="/>
+    </item>
+    <item>
+      <title>Koda 0.21 (Sequoia)</title>
+      <pubDate>Thu, 10 Dec 2026 05:08:51 +0000</pubDate>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>0.21</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:maximumSystemVersion>25.99</sparkle:maximumSystemVersion>
+      <description><![CDATA[<ul><li>Media: click the song, artist or cover to open it in Spotify or Apple Music</li><li>Media: fixed Apple Music opening the wrong artist</li><li>Media: the volume button only shows the app you're looking at</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.21/Koda-0.21-macOS-15.dmg" length="4021423" type="application/octet-stream" sparkle:edSignature="Du98TzA6+Dw0PDOi5AZ18Ba2cR4rYXmaSutiyiWcBd2YpWbkbr/mj1DhTtjqCIj/cc6OXuoZ47/xv/jwCt/+Cg=="/>
+    </item>
+    <item>
       <title>Koda 0.20</title>
       <pubDate>Thu, 10 Dec 2026 03:40:52 +0000</pubDate>
       <sparkle:version>21</sparkle:version>
