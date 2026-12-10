@@ -6,6 +6,25 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Koda 0.22</title>
+      <pubDate>Thu, 10 Dec 2026 05:28:49 +0000</pubDate>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>0.22</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Media: skip and back buttons animate like on iPhone</li><li>Media: play/pause no longer stutters when clicked</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.22/Koda-0.22-macOS-26%2B.dmg" length="4027967" type="application/octet-stream" sparkle:edSignature="gf2Hu72rvqL4h40a6wFbfSmfARGAoqwbya6FR/kfbMnWN8S1Yuw8xZ3iThjOGHB5v+sDvK98IDEDnBdEFxiiAQ=="/>
+    </item>
+    <item>
+      <title>Koda 0.22 (Sequoia)</title>
+      <pubDate>Thu, 10 Dec 2026 05:28:49 +0000</pubDate>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>0.22</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:maximumSystemVersion>25.99</sparkle:maximumSystemVersion>
+      <description><![CDATA[<ul><li>Media: skip and back buttons animate like on iPhone</li><li>Media: play/pause no longer stutters when clicked</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.22/Koda-0.22-macOS-15.dmg" length="4030444" type="application/octet-stream" sparkle:edSignature="QqbpZuyFJB4CNiIcwUk43xJL360PXiQVkhjLyvhGQTrx9+H1/g6pLS/nCy0TZyCGgrhTcPsdNpCQBG+CQj9LCg=="/>
+    </item>
+    <item>
       <title>Koda 0.21</title>
       <pubDate>Thu, 10 Dec 2026 05:08:51 +0000</pubDate>
       <sparkle:version>22</sparkle:version>
