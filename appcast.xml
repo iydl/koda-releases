@@ -6,6 +6,25 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Koda 0.24</title>
+      <pubDate>Sun, 13 Dec 2026 09:10:27 +0000</pubDate>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>0.24</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Settings: choose whether the extras menu shows icons, names or both</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.24/Koda-0.24-macOS-26%2B.dmg" length="4193114" type="application/octet-stream" sparkle:edSignature="1Y7rzRrUfDvrMh9nl+UoMn1SNv21QNJutJ0NOKVwK5w+9jZStxCqUWavsLFbjobcboVmUcAx8sGLHRR97bfzDg=="/>
+    </item>
+    <item>
+      <title>Koda 0.24 (Sequoia)</title>
+      <pubDate>Sun, 13 Dec 2026 09:10:27 +0000</pubDate>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>0.24</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:maximumSystemVersion>25.99</sparkle:maximumSystemVersion>
+      <description><![CDATA[<ul><li>Settings: choose whether the extras menu shows icons, names or both</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.24/Koda-0.24-macOS-15.dmg" length="4194032" type="application/octet-stream" sparkle:edSignature="dmnkIokOJRrRjxg1wJQZfiRSXocPDTb2jypZCziq5FQKg5LPkjfU6UVZXp1h6Cn0pz+GZ358+sc/ywTXlhIlDQ=="/>
+    </item>
+    <item>
       <title>Koda 0.23</title>
       <pubDate>Sun, 13 Dec 2026 08:55:33 +0000</pubDate>
       <sparkle:version>24</sparkle:version>
