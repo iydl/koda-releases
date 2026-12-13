@@ -6,6 +6,25 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Koda 0.23</title>
+      <pubDate>Sun, 13 Dec 2026 08:55:33 +0000</pubDate>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>0.23</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>New Display extra: brightness, resolution, refresh rate, color mode and HDR</li><li>Display: arrange multiple screens by dragging</li><li>Display changes undo themselves after 10 seconds unless you click Keep</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.23/Koda-0.23-macOS-26%2B.dmg" length="4187615" type="application/octet-stream" sparkle:edSignature="eRxkNIO8IxH29GK5z2Ty9wWxrKYSq8Wn4H3K6WQ7Z19xElyhD9MFHNBWohajyNDAXyKMLD2YLbQMGdAugTZ2CQ=="/>
+    </item>
+    <item>
+      <title>Koda 0.23 (Sequoia)</title>
+      <pubDate>Sun, 13 Dec 2026 08:55:33 +0000</pubDate>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>0.23</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:maximumSystemVersion>25.99</sparkle:maximumSystemVersion>
+      <description><![CDATA[<ul><li>New Display extra: brightness, resolution, refresh rate, color mode and HDR</li><li>Display: arrange multiple screens by dragging</li><li>Display changes undo themselves after 10 seconds unless you click Keep</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.23/Koda-0.23-macOS-15.dmg" length="4188501" type="application/octet-stream" sparkle:edSignature="HrR2by/vsPS/U48cTT1UcFjf7mrGC4q3ctcP6P7+pCZvTYhBMArZbRV09Hk/v5gWJsAKxs80OMQqYZT7mBQ3Dw=="/>
+    </item>
+    <item>
       <title>Koda 0.22</title>
       <pubDate>Thu, 10 Dec 2026 05:28:49 +0000</pubDate>
       <sparkle:version>23</sparkle:version>
