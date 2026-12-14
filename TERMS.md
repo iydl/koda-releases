@@ -1,6 +1,6 @@
 # Koda Terms of Service
 
-Last updated: December 7, 2026
+Last updated: December 14, 2026
 
 By downloading, installing or using Koda ("the app"), you agree to these terms. If you don't agree, don't use Koda.
 
@@ -21,20 +21,17 @@ Koda's tools only act when you switch them on or use them. Some of them change h
 - **Sound** can change each app's volume and which speaker it plays on.
 - **Keep Awake** stops your Mac from sleeping, which uses more battery.
 - **Screenshots** can switch off Apple's screenshot shortcuts while Koda runs. They are put back the way they were when you turn the option off or quit Koda.
+- **System** can pause, quit and force quit apps and processes you pick. Force quitting loses unsaved work, so Koda asks first.
+- **Display** can change resolution, refresh rate, colour mode, brightness and how screens are arranged. Changes undo themselves after 10 seconds unless you click Keep.
+- **Media** controls Spotify, Music and other players: play, pause, skip, shuffle, repeat and their own volume.
 
 You are responsible for what you choose to delete or change. Keep backups of anything important.
 
 ## 5. Permissions
-Koda asks macOS for permissions (such as Accessibility, Screen Recording, System Audio Recording, Full Disk Access, Location and Notifications) only for the tools that need them. You can turn any of them off at any time in System Settings → Privacy & Security.
+Koda asks macOS for permissions (such as Accessibility, Screen Recording, System Audio Recording, Full Disk Access, Location, Automation and Notifications) only for the tools that need them. You can turn any of them off at any time in System Settings → Privacy & Security.
 
 ## 6. Privacy
-Koda has no accounts, ads, tracking or analytics. It does not collect, upload or sell your data. Everything Koda measures stays on your Mac.
-
-Koda only connects to the internet to:
-- **check for and download updates** from GitHub (github.com and raw.githubusercontent.com). You can turn automatic checks off in Settings → About.
-- **test your connection and look up your public IP address** in the Network tab, using Cloudflare (1.1.1.1).
-
-Clipboard history and screenshots are kept only on your Mac. Clipboard history is cleared when Koda quits unless you choose to keep it. GitHub and Cloudflare have their own privacy policies.
+Koda has no accounts, ads, tracking or analytics. It does not collect, upload or sell your data. It only goes online to check for updates, test your connection (Network tab), get the weather (Weather tab) and open songs you click (Media tab). The Privacy Policy (PRIVACY.md, also in Settings → About) explains exactly what is sent and to whom.
 
 ## 7. Updates
 Koda checks for new versions and downloads them in the background. Nothing installs until you click Update, or until you quit Koda with an update waiting. Updates are digitally signed, so Koda only installs genuine ones.
