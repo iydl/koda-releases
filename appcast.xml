@@ -6,6 +6,25 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Koda 0.25</title>
+      <pubDate>Mon, 14 Dec 2026 10:14:16 +0000</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>0.25</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>New Weather extra: current weather, hourly forecast, next 10 or 16 days and the past 7 days</li><li>Weather: click a day to see its temperature and rain chance hour by hour</li><li>Weather: temperature in the menu bar and on the Overview</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.25/Koda-0.25-macOS-26%2B.dmg" length="4433894" type="application/octet-stream" sparkle:edSignature="NDG4wAEVBdhEPQuND1oIjky3hsW6EiKWEHhYUIndJCij/1ug/czgSWHKmMpTUM8DA1tV70C1pyymng52YoMnBw=="/>
+    </item>
+    <item>
+      <title>Koda 0.25 (Sequoia)</title>
+      <pubDate>Mon, 14 Dec 2026 10:14:16 +0000</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>0.25</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:maximumSystemVersion>25.99</sparkle:maximumSystemVersion>
+      <description><![CDATA[<ul><li>New Weather extra: current weather, hourly forecast, next 10 or 16 days and the past 7 days</li><li>Weather: click a day to see its temperature and rain chance hour by hour</li><li>Weather: temperature in the menu bar and on the Overview</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.25/Koda-0.25-macOS-15.dmg" length="4431330" type="application/octet-stream" sparkle:edSignature="NvrCP00ysRz31Tu8UEDRfMEp68m02rVV9ATGj/3chtlS9Wbv+17xN+ihqBPR+2+vgNkGC2F5JqwZysLLMapNAA=="/>
+    </item>
+    <item>
       <title>Koda 0.24</title>
       <pubDate>Sun, 13 Dec 2026 09:10:27 +0000</pubDate>
       <sparkle:version>25</sparkle:version>
