@@ -6,6 +6,25 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Koda 0.27</title>
+      <pubDate>Sun, 20 Dec 2026 18:31:21 +0000</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>0.27</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Safer: other programs can no longer borrow Koda's permissions</li><li>Clean Up moves files to the Trash and checks them again first; emptying the Trash is your choice each time</li><li>Screenshots that fail to save are kept so you can try again</li><li>Copied screenshots paste once instead of twice</li><li>Apps you paused unfreeze if Koda ever crashes</li><li>Weather and Media handle bad replies safely</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.27/Koda-0.27-macOS-26%2B.dmg" length="4527959" type="application/octet-stream" sparkle:edSignature="V3uXKgUH5xj7vpBGMYHojqBqJvgpEitgZxjaHr4yEvM7xncszCFQCfw3t6WcqmGGCZ8laOfh2ySO2+omXXQfBQ=="/>
+    </item>
+    <item>
+      <title>Koda 0.27 (Sequoia)</title>
+      <pubDate>Sun, 20 Dec 2026 18:31:21 +0000</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>0.27</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:maximumSystemVersion>25.99</sparkle:maximumSystemVersion>
+      <description><![CDATA[<ul><li>Safer: other programs can no longer borrow Koda's permissions</li><li>Clean Up moves files to the Trash and checks them again first; emptying the Trash is your choice each time</li><li>Screenshots that fail to save are kept so you can try again</li><li>Copied screenshots paste once instead of twice</li><li>Apps you paused unfreeze if Koda ever crashes</li><li>Weather and Media handle bad replies safely</li></ul>]]></description>
+      <enclosure url="https://github.com/iydl/koda-releases/releases/download/v0.27/Koda-0.27-macOS-15.dmg" length="4534940" type="application/octet-stream" sparkle:edSignature="5qloFnxtRlYSnsfEFqeqDGY6XY+pDOfCkH8XHeAvKUKA/bHH1hAYgowz10Slh0sggMt9GYT7OnLQGSGittBlAQ=="/>
+    </item>
+    <item>
       <title>Koda 0.26</title>
       <pubDate>Mon, 14 Dec 2026 10:35:59 +0000</pubDate>
       <sparkle:version>27</sparkle:version>
